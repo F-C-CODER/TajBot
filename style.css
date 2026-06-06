@@ -1,0 +1,6 @@
+body{font-family:Arial,sans-serif;background:#f4f4f4}
+.container{text-align:center;padding:20px}
+.taj-image{max-width:800px;width:100%;border-radius:10px}
+.chat-box{background:#fff;padding:20px;margin:20px auto;max-width:800px;min-height:120px}
+input{width:60%;padding:10px}
+button{padding:10px;margin-left:5px}
